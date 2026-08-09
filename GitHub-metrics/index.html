@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LeetMetric</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>GitHub Profile Finder</h1>
+        <div class="user-container">
+            <p>Enter your GitHub username here:</p>
+            <div class="user-input-container">
+                <input type="text" id="user-input" placeholder=" Enter your GitHub username here">
+                <button id="search-btn">Search</button>
+            </div>
+        </div>
+        <div class="stats-container">
+            <div class="progress">
+                <div class="progress-item">
+                    <div class="easy-progress circle">
+                        <span id="easy-label"></span>
+                        Repositories
+                    </div>
+                </div>
+                <div class="progress-item">
+                    <div class="medium-progress circle">
+                        <span id="medium-label"></span>
+                        Followers
+                    </div>
+                </div>
+                <div class="progress-item">
+                    <div class="hard-progress circle">
+                        <span id="hard-label"></span>
+                        Following
+                    </div>
+                </div>
+            </div>
+            <div class="stats-card">
+                <!-- directly populated the javascript code here to show the stats of the user in the card -->
+            </div>
+        </div> 
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
