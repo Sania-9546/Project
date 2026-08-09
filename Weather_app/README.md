@@ -90,6 +90,6 @@ APIs, asynchronous functions, Fetch API, browser geolocation and dynamic
 content updates.
 
 Author
--------------
+------------
 Sania
 
