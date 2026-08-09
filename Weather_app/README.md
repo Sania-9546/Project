@@ -89,7 +89,7 @@ I created this project to practice JavaScript and learn how to work with
 APIs, asynchronous functions, Fetch API, browser geolocation and dynamic 
 content updates.
 
-##Author
+Author
 -------------
 Sania
 
