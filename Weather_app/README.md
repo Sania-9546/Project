@@ -93,6 +93,3 @@ content updates.
 -------------
 Sania
 
-## Author
-
-Sania
